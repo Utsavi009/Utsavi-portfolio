@@ -75,7 +75,7 @@ const copy: Record<
 > = {
   en: {
     nav: ["About", "Skills", "Experience", "Education", "Contact"],
-    available: "Open to frontend opportunities",
+    available: "Open to Fullstack opportunities",
     role: "Frontend Developer",
     intro: "I build thoughtful, responsive digital experiences.",
     lead: "Frontend developer with 4+ years of professional experience creating scalable web applications with React, Angular and TypeScript. I care about clean code, performance and interfaces that work beautifully across devices.",
@@ -235,7 +235,7 @@ const copy: Record<
   },
   de: {
     nav: ["Über mich", "Kenntnisse", "Erfahrung", "Ausbildung", "Kontakt"],
-    available: "Offen für neue Frontend-Möglichkeiten",
+    available: "Offen für neue Fullstack-Möglichkeiten",
     role: "Frontend-Entwicklerin",
     intro: "Ich entwickle durchdachte und responsive digitale Erlebnisse.",
     lead: "Frontend-Entwicklerin mit mehr als 4 Jahren Berufserfahrung in der Entwicklung skalierbarer Webanwendungen mit React, Angular und TypeScript. Mein Fokus liegt auf sauberem Code, Performance und benutzerfreundlichen Oberflächen für alle Geräte.",
